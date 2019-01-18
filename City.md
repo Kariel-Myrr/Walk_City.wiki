@@ -2,7 +2,7 @@
 * id
 * hp
 * type
-* activ
+* active
 * people
 * damage
-* invent
+* inventory
