@@ -1,1 +1,7 @@
-Welcome to the Walk_City wiki!
+* name  
+* id
+* hp
+* type
+* people
+* damage
+* invent
