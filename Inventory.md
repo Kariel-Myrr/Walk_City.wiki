@@ -1,0 +1,2 @@
+Array<Item>
+* item (Resource)
