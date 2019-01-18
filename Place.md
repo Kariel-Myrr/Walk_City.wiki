@@ -1,2 +1,2 @@
 * type
-* inventory (Place)
+* inventory
