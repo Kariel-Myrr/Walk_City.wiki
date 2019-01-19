@@ -1,1 +1,16 @@
-weapon
+### Список оружия:
+* type 1 - damage[1], slot[1]  
+price - tree[2] 
+* type 2 - damage[2], slot[1]  
+price - tree[3] stone[1]
+* type 3 - damage[3], slot[2]  
+price - tree[1] stone[2]
+* type 4 - damage[4], slot[2]  
+price - tree[3] stone[3]
+* type 5 - damage[3], slot[1]  
+price - tree[2] stone[4]
+* type 6 - damage[8], slot[2]  
+price - tree[4] stone[6] iron[2]
+###  Инвентарь
+* slots[2]
+* storage[10]
