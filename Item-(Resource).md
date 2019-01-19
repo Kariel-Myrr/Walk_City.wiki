@@ -1,5 +1,5 @@
 * tree
 * stone
 * iron
-* eat
+* food
 * water
