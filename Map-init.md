@@ -7,9 +7,9 @@
 5. high[5-15]  
 
 Типы площадок:  
-* Поляна - tree[low] stone[low] iron[null] eat[high] water[small]  
-* Лес    - tree[high] stone[null] iron[null] eat[small] water[low]  
-* Озеро  - tree[null] stone[small] iron[low] eat[medium] water[medium]  
-* Море   - tree[null] stone[small] iron[low] eat[medium] water[high]  
-* Пустыня- tree[low] stone[low] iron[small] eat[low] water[null]  
-* Горы   - tree[null] stone[medium] iron[high] eat[low] water[low]  
+* Поляна - tree[low] stone[low] iron[null] food[high] water[small]  
+* Лес    - tree[high] stone[null] iron[null] food[small] water[low]  
+* Озеро  - tree[null] stone[small] iron[low] food[medium] water[medium]  
+* Море   - tree[null] stone[small] iron[low] food[medium] water[high]  
+* Пустыня- tree[low] stone[low] iron[small] food[low] water[null]  
+* Горы   - tree[null] stone[medium] iron[high] food[low] water[low]  
