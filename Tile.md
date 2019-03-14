@@ -1,0 +1,6 @@
+* type
+* inventory
+
+Types:
+
+Hills
