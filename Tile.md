@@ -1,7 +1,7 @@
 * type
 * inventory
 
-Types:
+### Types:
 
 Fields:
 
