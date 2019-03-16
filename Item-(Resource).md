@@ -1,4 +1,4 @@
-* tree
+* wood
 * stone
 * iron
 * food
